@@ -1,0 +1,76 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# === Docker ===
+.docker/
+docker-compose.override.yml
+
+# === Logs ===
+logs/
+*.log
+
+# === Environment ===
+.env
+.env.local
+.env.production
+
+# === Secrets & Keys ===
+certs/
+*.pem
+*.key
+secrets/
+
+# === Database ===
+data/
+chroma_data/
+*.db
+*.sqlite
+*.sqlite3
+
+# === IDE ===
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Temporary files ===
+tmp/
+temp/
+*.tmp
+
+# === Test files ===
+test_oauth.py
+test_*.py
+
+# === Sensitive configs ===
+# Раскомментируйте, если не хотите публиковать конфиги
+# config/partners.json
+# nginx.conf
+

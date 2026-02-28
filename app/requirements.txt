@@ -1,0 +1,10 @@
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+pydantic==2.6.1
+requests==2.31.0
+chromadb==0.4.24
+langchain==0.1.9
+langchain-community==0.0.24
+langchain-core==0.1.29
+ollama==0.1.7
+phonenumbers>=8.13.0
